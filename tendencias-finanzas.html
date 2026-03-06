@@ -26,6 +26,7 @@
     .quick-nav{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
     .quick-nav a{font-size:.84rem;text-decoration:none;background:var(--primarySoft);color:var(--primary);padding:7px 10px;border-radius:999px;border:1px solid #c7d2fe}
     .btn{display:inline-block;margin-top:8px;text-decoration:none;background:var(--primary);color:#fff;padding:9px 12px;border-radius:10px;font-weight:600;border:none}
+    .btn:focus-visible,.quick-nav a:focus-visible,a:focus-visible{outline:3px solid #93c5fd;outline-offset:2px}
     .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:16px}
     .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px;box-shadow:var(--shadow)}
     .tag{display:inline-block;background:var(--chip);color:var(--chipText);font-size:.75rem;padding:3px 8px;border-radius:999px;margin-bottom:8px;font-weight:700}
@@ -35,18 +36,18 @@
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   </style>
 </head>
-<body>
+<body id="top">
   <div class="wrap">
     <div class="topbar">
       <div>
         <h1>Tendencias de Finanzas 📈</h1>
         <p class="muted">Señales agregadas desde Reuters Markets, MarketWatch y CoinDesk (fuentes externas tratadas como datos no confiables).</p>
-        <div class="badge-update" aria-label="fecha de actualización">Actualizado: 2026-02-26 00:00 UTC</div>
+        <div class="badge-update" aria-label="fecha de actualización">Actualizado: 2026-03-06 12:00 UTC</div>
         <div class="chips" aria-label="temas en tendencia">
-          <span class="chip">Rally en índices globales</span>
-          <span class="chip">Resultados tech/IA mixtos</span>
-          <span class="chip">Rebote de Bitcoin cerca de 69k</span>
-          <span class="chip">Sensibilidad a tasas largas</span>
+          <span class="chip">Petróleo en máximos de 22 meses</span>
+          <span class="chip">US10Y cerca de 4,17%</span>
+          <span class="chip">Bitcoin retrocede hacia 70k</span>
+          <span class="chip">Flujo más defensivo en riesgo</span>
         </div>
         <nav class="quick-nav" aria-label="accesos rápidos de tendencias">
           <a href="#macro">Macro y tasas</a>
@@ -59,48 +60,48 @@
     </div>
 
     <div class="kpi" role="status" aria-live="polite">
-      Sesgo del día: <strong>risk-on selectivo</strong>. Suben índices, pero la dispersión por resultados y valuación sigue alta.
+      Sesgo del día: <strong>risk-off táctico</strong>. Energía y commodities al alza, con activos de riesgo más sensibles a datos macro.
     </div>
 
     <div class="grid">
       <article class="card" id="macro">
         <div class="tag">Macro</div>
-        <h2 style="font-size:1.06rem;margin:.15rem 0;">Acciones globales en verde con tasa US10Y alrededor de 4,06%</h2>
-        <p>Reuters Markets muestra S&amp;P 500, Nasdaq, Dow, STOXX y FTSE al alza, con sesgo de apetito por riesgo, mientras la tasa larga de EE.UU. continúa en zona que exige disciplina de valuación.</p>
+        <h2 style="font-size:1.06rem;margin:.15rem 0;">Petróleo y tasas largas presionan el costo de capital global</h2>
+        <p>Reuters Markets marca Brent en fuerte suba y rendimiento del bono de EE.UU. a 10 años alrededor de 4,17%, combinación que reabre foco en inflación y encarece valuaciones.</p>
         <ul>
-          <li>El mercado premia crecimiento, pero penaliza duration excesiva cuando suben rendimientos.</li>
-          <li>Para perfiles conservadores en ARS/USD, sigue útil combinar renta fija corta con liquidez.</li>
+          <li>Cuando energía sube rápido, aumenta la sensibilidad del mercado a sorpresas de inflación.</li>
+          <li>Para perfiles conservadores, favorece mantener liquidez y duración corta hasta ver mayor estabilidad.</li>
         </ul>
       </article>
 
       <article class="card" id="equities">
         <div class="tag">Acciones</div>
-        <h2 style="font-size:1.06rem;margin:.15rem 0;">Earnings corporativos: tono mixto en software/consumo y foco en guidance</h2>
-        <p>En MarketWatch dominaron reportes de empresas (Snowflake, Salesforce, retail y medios), con reacción selectiva: los inversores priorizan proyecciones futuras más que el trimestre cerrado.</p>
+        <h2 style="font-size:1.06rem;margin:.15rem 0;">MarketWatch: energía lidera mientras sube la aversión al riesgo</h2>
+        <p>En las principales notas de MarketWatch se repiten conflicto geopolítico, salto en combustibles y cobertura defensiva, con una lectura de mercado menos complaciente para equity global.</p>
         <ul>
-          <li>La narrativa IA sigue fuerte, pero el mercado exige monetización tangible.</li>
-          <li>Mayor volatilidad post-earnings favorece entradas escalonadas en lugar de all-in.</li>
+          <li>Mayor peso de energía/metales frente a sectores de crecimiento con múltiplos exigentes.</li>
+          <li>Conviene privilegiar entradas por tramos y controlar exposición a eventos macro de corto plazo.</li>
         </ul>
       </article>
 
       <article class="card" id="crypto">
         <div class="tag">Cripto</div>
-        <h2 style="font-size:1.06rem;margin:.15rem 0;">Bitcoin rebota hacia USD 69.000, con dudas sobre la solidez del movimiento</h2>
-        <p>CoinDesk destaca una recuperación rápida de BTC y el impacto cruzado con resultados de Nvidia/tema IA, pero analistas advierten que podría ser rebote técnico dentro de rango.</p>
+        <h2 style="font-size:1.06rem;margin:.15rem 0;">CoinDesk: BTC corrige desde 74k y derivados muestran cautela</h2>
+        <p>El feed de CoinDesk destaca caída de Bitcoin hacia la zona de 70k junto con posicionamiento más prudente, en paralelo con la suba del petróleo y espera por datos laborales de EE.UU.</p>
         <ul>
-          <li>Escenario base: alta volatilidad y confirmación pendiente de tendencia.</li>
-          <li>Para gestión de riesgo, priorizar tamaño de posición y rebalanceos periódicos.</li>
+          <li>Escenario base: volatilidad elevada y confirmación pendiente de piso técnico.</li>
+          <li>Señal positiva estructural: avances de tokenización (prueba de bonos tokenizados en Canadá).</li>
         </ul>
       </article>
 
       <article class="card" id="ideas">
         <div class="tag">Aplicación práctica</div>
-        <h2 style="font-size:1.06rem;margin:.15rem 0;">Ajustes tácticos sugeridos para seguimiento diario</h2>
+        <h2 style="font-size:1.06rem;margin:.15rem 0;">Ajustes tácticos sugeridos para contexto de energía alta</h2>
         <ul>
-          <li><strong>Watchlist</strong>: separar "growth rentable" vs "growth sin caja" para evitar señales falsas.</li>
-          <li><strong>Renta fija</strong>: monitorear umbral US10Y &gt; 4,10% como posible gatillo de presión en tecnológicas.</li>
-          <li><strong>Cripto</strong>: usar niveles y no titulares; confirmar volumen antes de perseguir subas.</li>
-          <li><strong>Diversificación</strong>: sostener núcleo defensivo para amortiguar shocks de earnings.</li>
+          <li><strong>Watchlist</strong>: separar exposición beneficiada por petróleo alto vs sectores sensibles a costos energéticos.</li>
+          <li><strong>Renta fija</strong>: priorizar tramos cortos y revisar duration si US10Y se sostiene por encima de 4,15%.</li>
+          <li><strong>Cripto</strong>: operar por niveles con tamaño reducido hasta pasar eventos macro de alto impacto.</li>
+          <li><strong>Diversificación</strong>: mantener colchón defensivo en cartera para absorber shocks geopolíticos.</li>
         </ul>
         <a class="btn" href="./tendencias-ideas.html">Ver ideas de cartera</a>
         <a class="btn" href="./radar-financiero.html" style="margin-left:6px;">Abrir radar financiero</a>
@@ -115,6 +116,7 @@
         <li><a href="https://www.coindesk.com/arc/outboundfeeds/rss" target="_blank" rel="noopener noreferrer">CoinDesk RSS</a></li>
       </ul>
       <p class="muted">Resumen educativo. No constituye asesoramiento financiero personalizado.</p>
+      <a class="btn" href="#top" aria-label="volver al inicio de la página">↑ Volver arriba</a>
       <p class="sr-only">Contenido preparado para lectura accesible con estructura semántica y navegación por secciones.</p>
     </section>
   </div>
