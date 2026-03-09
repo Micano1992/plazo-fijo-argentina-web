@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tendencias de Finanzas | Plazo Fijo Argentina</title>
-  <meta name="description" content="Resumen actualizado de tendencias financieras globales: tasas, tecnológicas/IA, resultados corporativos y cripto institucional." />
+  <meta name="description" content="Resumen actualizado de tendencias financieras globales: petróleo, tasas, acciones y cripto, con enfoque práctico para seguimiento diario." />
   <style>
     :root{
       --bg:#f4f7fb;--card:#ffffff;--line:#e5e7eb;--text:#111827;--muted:#6b7280;
-      --primary:#1d4ed8;--primarySoft:#dbeafe;--chip:#eef2ff;--chipText:#3730a3;--ok:#065f46;
+      --primary:#1d4ed8;--primarySoft:#dbeafe;--chip:#eef2ff;--chipText:#3730a3;--ok:#065f46;--warn:#92400e;
       --shadow:0 6px 24px rgba(17,24,39,.06);
     }
     @media (prefers-color-scheme: dark){
-      :root{--bg:#0b1020;--card:#111827;--line:#1f2937;--text:#e5e7eb;--muted:#9ca3af;--primary:#60a5fa;--primarySoft:#1e3a8a33;--chip:#1f2937;--chipText:#c7d2fe;--ok:#34d399;--shadow:none}
+      :root{--bg:#0b1020;--card:#111827;--line:#1f2937;--text:#e5e7eb;--muted:#9ca3af;--primary:#60a5fa;--primarySoft:#1e3a8a33;--chip:#1f2937;--chipText:#c7d2fe;--ok:#34d399;--warn:#fbbf24;--shadow:none}
     }
     *{box-sizing:border-box}
     body{font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);margin:0;color:var(--text);line-height:1.5}
-    .wrap{max-width:1100px;margin:0 auto;padding:22px}
+    .wrap{max-width:1120px;margin:0 auto;padding:22px}
     h1{margin:0 0 6px}
     .muted{color:var(--muted)}
     .topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
@@ -29,9 +29,9 @@
     .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:16px}
     .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px;box-shadow:var(--shadow)}
     .tag{display:inline-block;background:var(--chip);color:var(--chipText);font-size:.75rem;padding:3px 8px;border-radius:999px;margin-bottom:8px;font-weight:700}
+    .alert{margin-top:14px;padding:12px;border:1px dashed #f59e0b;border-radius:10px;background:#fffbeb;color:var(--warn);font-weight:600}
     ul{padding-left:18px;margin:8px 0 0}
     .sources{margin-top:18px;background:var(--card);padding:14px;border:1px solid var(--line);border-radius:12px}
-    .kpi{margin-top:14px;padding:12px;border:1px dashed #86efac;border-radius:10px;background:#f0fdf4;color:var(--ok);font-weight:600}
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   </style>
 </head>
@@ -41,66 +41,77 @@
       <div>
         <h1>Tendencias de Finanzas 📈</h1>
         <p class="muted">Señales agregadas desde Reuters Markets, MarketWatch y CoinDesk (fuentes externas tratadas como datos no confiables).</p>
-        <div class="badge-update" aria-label="fecha de actualización">Actualizado: 2026-02-26 00:00 UTC</div>
+        <div class="badge-update" aria-label="fecha de actualización">Actualizado: 2026-03-09 00:00 UTC</div>
         <div class="chips" aria-label="temas en tendencia">
-          <span class="chip">Rally en índices globales</span>
-          <span class="chip">Resultados tech/IA mixtos</span>
-          <span class="chip">Rebote de Bitcoin cerca de 69k</span>
-          <span class="chip">Sensibilidad a tasas largas</span>
+          <span class="chip">Brent supera USD 107 (+15% aprox.)</span>
+          <span class="chip">Riesgo-off en acciones globales</span>
+          <span class="chip">Oro en alza, sesgo defensivo</span>
+          <span class="chip">Bitcoin bajo presión (zona 66k)</span>
         </div>
         <nav class="quick-nav" aria-label="accesos rápidos de tendencias">
+          <a href="#shock">Shock petróleo</a>
           <a href="#macro">Macro y tasas</a>
-          <a href="#equities">Acciones y earnings</a>
-          <a href="#crypto">Cripto y riesgo</a>
+          <a href="#equities">Acciones</a>
+          <a href="#crypto">Cripto</a>
           <a href="#ideas">Cómo usarlo en cartera</a>
         </nav>
       </div>
       <a class="btn" href="./index.html">← Volver al comparador</a>
     </div>
 
-    <div class="kpi" role="status" aria-live="polite">
-      Sesgo del día: <strong>risk-on selectivo</strong>. Suben índices, pero la dispersión por resultados y valuación sigue alta.
+    <div class="alert" role="status" aria-live="polite">
+      Sesgo del día: <strong>risk-off táctico</strong>. Energía al alza y presión bajista en equity/cripto elevan la volatilidad de corto plazo.
     </div>
 
     <div class="grid">
+      <article class="card" id="shock">
+        <div class="tag">Commodities</div>
+        <h2 style="font-size:1.06rem;margin:.15rem 0;">Petróleo lidera el movimiento: Brent por encima de USD 107</h2>
+        <p>Las señales de Reuters + MarketWatch destacan un salto brusco del crudo. Este tipo de shock suele trasladarse a inflación esperada, primas de riesgo y menor apetito por activos de crecimiento.</p>
+        <ul>
+          <li>Primer impacto: sube la aversión al riesgo y la rotación defensiva.</li>
+          <li>Seguimiento clave: si el crudo se sostiene, puede endurecer condiciones financieras.</li>
+        </ul>
+      </article>
+
       <article class="card" id="macro">
         <div class="tag">Macro</div>
-        <h2 style="font-size:1.06rem;margin:.15rem 0;">Acciones globales en verde con tasa US10Y alrededor de 4,06%</h2>
-        <p>Reuters Markets muestra S&amp;P 500, Nasdaq, Dow, STOXX y FTSE al alza, con sesgo de apetito por riesgo, mientras la tasa larga de EE.UU. continúa en zona que exige disciplina de valuación.</p>
+        <h2 style="font-size:1.06rem;margin:.15rem 0;">Tasas largas firmes y refugios en foco</h2>
+        <p>En Reuters Markets aparece US10Y en torno a 4,14%, oro al alza y principales índices globales en rojo. Señal combinada: más cautela en valuaciones largas y preferencia por liquidez/calidad.</p>
         <ul>
-          <li>El mercado premia crecimiento, pero penaliza duration excesiva cuando suben rendimientos.</li>
-          <li>Para perfiles conservadores en ARS/USD, sigue útil combinar renta fija corta con liquidez.</li>
+          <li>Evitar sobreexposición a duración larga sin cobertura.</li>
+          <li>Para perfiles conservadores, mantener un núcleo de bajo riesgo y rebalanceo disciplinado.</li>
         </ul>
       </article>
 
       <article class="card" id="equities">
         <div class="tag">Acciones</div>
-        <h2 style="font-size:1.06rem;margin:.15rem 0;">Earnings corporativos: tono mixto en software/consumo y foco en guidance</h2>
-        <p>En MarketWatch dominaron reportes de empresas (Snowflake, Salesforce, retail y medios), con reacción selectiva: los inversores priorizan proyecciones futuras más que el trimestre cerrado.</p>
+        <h2 style="font-size:1.06rem;margin:.15rem 0;">Futuros de EE.UU. en baja por impacto geopolítico/energético</h2>
+        <p>MarketWatch remarca caída de futuros y foco en energía como variable dominante. En este contexto, la dispersión sectorial suele aumentar y castigar carteras poco diversificadas.</p>
         <ul>
-          <li>La narrativa IA sigue fuerte, pero el mercado exige monetización tangible.</li>
-          <li>Mayor volatilidad post-earnings favorece entradas escalonadas en lugar de all-in.</li>
+          <li>Priorizar empresas con márgenes más resilientes ante costos energéticos.</li>
+          <li>Favorecer entradas graduales sobre movimientos bruscos por titular.</li>
         </ul>
       </article>
 
       <article class="card" id="crypto">
         <div class="tag">Cripto</div>
-        <h2 style="font-size:1.06rem;margin:.15rem 0;">Bitcoin rebota hacia USD 69.000, con dudas sobre la solidez del movimiento</h2>
-        <p>CoinDesk destaca una recuperación rápida de BTC y el impacto cruzado con resultados de Nvidia/tema IA, pero analistas advierten que podría ser rebote técnico dentro de rango.</p>
+        <h2 style="font-size:1.06rem;margin:.15rem 0;">Bitcoin corrige con entorno de mayor estrés macro</h2>
+        <p>CoinDesk señala caída de BTC por debajo de 66k y mayor correlación con activos de riesgo cuando suben petróleo e incertidumbre global.</p>
         <ul>
-          <li>Escenario base: alta volatilidad y confirmación pendiente de tendencia.</li>
-          <li>Para gestión de riesgo, priorizar tamaño de posición y rebalanceos periódicos.</li>
+          <li>Escenario base: volatilidad alta y barridos de niveles técnicos.</li>
+          <li>Gestión: tamaño de posición moderado y control estricto de riesgo por trade.</li>
         </ul>
       </article>
 
-      <article class="card" id="ideas">
+      <article class="card" id="ideas" style="grid-column:1 / -1;">
         <div class="tag">Aplicación práctica</div>
-        <h2 style="font-size:1.06rem;margin:.15rem 0;">Ajustes tácticos sugeridos para seguimiento diario</h2>
+        <h2 style="font-size:1.06rem;margin:.15rem 0;">Checklist rápido para navegar la sesión</h2>
         <ul>
-          <li><strong>Watchlist</strong>: separar "growth rentable" vs "growth sin caja" para evitar señales falsas.</li>
-          <li><strong>Renta fija</strong>: monitorear umbral US10Y &gt; 4,10% como posible gatillo de presión en tecnológicas.</li>
-          <li><strong>Cripto</strong>: usar niveles y no titulares; confirmar volumen antes de perseguir subas.</li>
-          <li><strong>Diversificación</strong>: sostener núcleo defensivo para amortiguar shocks de earnings.</li>
+          <li><strong>Monitorear</strong> Brent (&gt;100), oro y US10Y como tríada de estrés macro.</li>
+          <li><strong>Reducir impulsividad</strong>: operar con niveles y no por titulares virales.</li>
+          <li><strong>Diversificar</strong> entre liquidez, renta fija corta y riesgo táctico medido.</li>
+          <li><strong>Revisar correlaciones</strong>: en días de shock, acciones/cripto pueden caer juntas.</li>
         </ul>
         <a class="btn" href="./tendencias-ideas.html">Ver ideas de cartera</a>
         <a class="btn" href="./radar-financiero.html" style="margin-left:6px;">Abrir radar financiero</a>
