@@ -4,18 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tendencias de Finanzas | Plazo Fijo Argentina</title>
-  <meta name="description" content="Resumen actualizado de tendencias financieras globales: tasas, tecnológicas/IA, resultados corporativos y cripto institucional." />
+  <meta name="description" content="Resumen actualizado de tendencias financieras globales: tasas, acciones, energía y cripto institucional." />
   <style>
     :root{
       --bg:#f4f7fb;--card:#ffffff;--line:#e5e7eb;--text:#111827;--muted:#6b7280;
       --primary:#1d4ed8;--primarySoft:#dbeafe;--chip:#eef2ff;--chipText:#3730a3;--ok:#065f46;
+      --warningBg:#fff7ed;--warningText:#9a3412;
       --shadow:0 6px 24px rgba(17,24,39,.06);
     }
     @media (prefers-color-scheme: dark){
-      :root{--bg:#0b1020;--card:#111827;--line:#1f2937;--text:#e5e7eb;--muted:#9ca3af;--primary:#60a5fa;--primarySoft:#1e3a8a33;--chip:#1f2937;--chipText:#c7d2fe;--ok:#34d399;--shadow:none}
+      :root{--bg:#0b1020;--card:#111827;--line:#1f2937;--text:#e5e7eb;--muted:#9ca3af;--primary:#60a5fa;--primarySoft:#1e3a8a33;--chip:#1f2937;--chipText:#c7d2fe;--ok:#34d399;--warningBg:#2a1408;--warningText:#fdba74;--shadow:none}
     }
     *{box-sizing:border-box}
     body{font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);margin:0;color:var(--text);line-height:1.5}
+    .skip-link{position:absolute;left:-9999px;top:auto}
+    .skip-link:focus{left:16px;top:16px;background:#111827;color:#fff;padding:8px 10px;border-radius:8px;z-index:999}
     .wrap{max-width:1100px;margin:0 auto;padding:22px}
     h1{margin:0 0 6px}
     .muted{color:var(--muted)}
@@ -29,78 +32,79 @@
     .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:16px}
     .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px;box-shadow:var(--shadow)}
     .tag{display:inline-block;background:var(--chip);color:var(--chipText);font-size:.75rem;padding:3px 8px;border-radius:999px;margin-bottom:8px;font-weight:700}
+    .snapshot{margin-top:14px;padding:12px;border:1px dashed #fdba74;border-radius:10px;background:var(--warningBg);color:var(--warningText);font-weight:600}
     ul{padding-left:18px;margin:8px 0 0}
     .sources{margin-top:18px;background:var(--card);padding:14px;border:1px solid var(--line);border-radius:12px}
-    .kpi{margin-top:14px;padding:12px;border:1px dashed #86efac;border-radius:10px;background:#f0fdf4;color:var(--ok);font-weight:600}
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   </style>
 </head>
 <body>
-  <div class="wrap">
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <div class="wrap" id="contenido">
     <div class="topbar">
       <div>
         <h1>Tendencias de Finanzas 📈</h1>
         <p class="muted">Señales agregadas desde Reuters Markets, MarketWatch y CoinDesk (fuentes externas tratadas como datos no confiables).</p>
-        <div class="badge-update" aria-label="fecha de actualización">Actualizado: 2026-02-26 00:00 UTC</div>
+        <div class="badge-update" aria-label="fecha de actualización">Actualizado: 2026-03-14 00:00 UTC</div>
         <div class="chips" aria-label="temas en tendencia">
-          <span class="chip">Rally en índices globales</span>
-          <span class="chip">Resultados tech/IA mixtos</span>
-          <span class="chip">Rebote de Bitcoin cerca de 69k</span>
-          <span class="chip">Sensibilidad a tasas largas</span>
+          <span class="chip">Índices globales en rojo</span>
+          <span class="chip">US10Y en 4,28%</span>
+          <span class="chip">Energía offshore en foco</span>
+          <span class="chip">Tokenización de Treasuries en récord</span>
         </div>
         <nav class="quick-nav" aria-label="accesos rápidos de tendencias">
           <a href="#macro">Macro y tasas</a>
-          <a href="#equities">Acciones y earnings</a>
-          <a href="#crypto">Cripto y riesgo</a>
-          <a href="#ideas">Cómo usarlo en cartera</a>
+          <a href="#equities">Acciones y política monetaria</a>
+          <a href="#crypto">Cripto y activos tokenizados</a>
+          <a href="#ideas">Cómo aplicarlo</a>
         </nav>
       </div>
       <a class="btn" href="./index.html">← Volver al comparador</a>
     </div>
 
-    <div class="kpi" role="status" aria-live="polite">
-      Sesgo del día: <strong>risk-on selectivo</strong>. Suben índices, pero la dispersión por resultados y valuación sigue alta.
+    <div class="snapshot" role="status" aria-live="polite">
+      Sesgo del día: <strong>defensivo con rotación temática</strong>. Caen los índices amplios, pero hay pockets de fortaleza en energía y activos de renta onchain.
     </div>
 
     <div class="grid">
       <article class="card" id="macro">
         <div class="tag">Macro</div>
-        <h2 style="font-size:1.06rem;margin:.15rem 0;">Acciones globales en verde con tasa US10Y alrededor de 4,06%</h2>
-        <p>Reuters Markets muestra S&amp;P 500, Nasdaq, Dow, STOXX y FTSE al alza, con sesgo de apetito por riesgo, mientras la tasa larga de EE.UU. continúa en zona que exige disciplina de valuación.</p>
+        <h2 style="font-size:1.06rem;margin:.15rem 0;">Mercados globales corrigen con tasas largas todavía exigentes</h2>
+        <p>Reuters mostró retrocesos en S&amp;P 500, Nasdaq, Dow, STOXX y Nikkei, junto con un rendimiento del bono del Tesoro a 10 años de EE.UU. alrededor de 4,28%.</p>
         <ul>
-          <li>El mercado premia crecimiento, pero penaliza duration excesiva cuando suben rendimientos.</li>
-          <li>Para perfiles conservadores en ARS/USD, sigue útil combinar renta fija corta con liquidez.</li>
+          <li>El costo de capital sigue alto para valuaciones growth exigentes.</li>
+          <li>Para carteras conservadoras, mantener liquidez y duración corta sigue siendo prudente.</li>
         </ul>
       </article>
 
       <article class="card" id="equities">
         <div class="tag">Acciones</div>
-        <h2 style="font-size:1.06rem;margin:.15rem 0;">Earnings corporativos: tono mixto en software/consumo y foco en guidance</h2>
-        <p>En MarketWatch dominaron reportes de empresas (Snowflake, Salesforce, retail y medios), con reacción selectiva: los inversores priorizan proyecciones futuras más que el trimestre cerrado.</p>
+        <h2 style="font-size:1.06rem;margin:.15rem 0;">Rotación a energía y ruido adicional en el frente Fed</h2>
+        <p>En MarketWatch destacaron el rally de una empresa de energía offshore tras medidas regulatorias en EE.UU. y nuevas demoras políticas alrededor del liderazgo de la Fed.</p>
         <ul>
-          <li>La narrativa IA sigue fuerte, pero el mercado exige monetización tangible.</li>
-          <li>Mayor volatilidad post-earnings favorece entradas escalonadas en lugar de all-in.</li>
+          <li>La dispersión sectorial aumenta: no todo el mercado se mueve igual.</li>
+          <li>Conviene reforzar diversificación y revisar exposición a eventos políticos.</li>
         </ul>
       </article>
 
       <article class="card" id="crypto">
         <div class="tag">Cripto</div>
-        <h2 style="font-size:1.06rem;margin:.15rem 0;">Bitcoin rebota hacia USD 69.000, con dudas sobre la solidez del movimiento</h2>
-        <p>CoinDesk destaca una recuperación rápida de BTC y el impacto cruzado con resultados de Nvidia/tema IA, pero analistas advierten que podría ser rebote técnico dentro de rango.</p>
+        <h2 style="font-size:1.06rem;margin:.15rem 0;">Crecimiento onchain fuerte, pero precios dispares</h2>
+        <p>CoinDesk resaltó mayor actividad en XRP Ledger con precio todavía rezagado y nuevo máximo del mercado de Treasuries tokenizados (~USD 11B), con Circle superando a BlackRock en ese segmento.</p>
         <ul>
-          <li>Escenario base: alta volatilidad y confirmación pendiente de tendencia.</li>
-          <li>Para gestión de riesgo, priorizar tamaño de posición y rebalanceos periódicos.</li>
+          <li>Se sostiene la tendencia de búsqueda de rendimiento en instrumentos tokenizados.</li>
+          <li>Actividad de red y precio no siempre convergen en el corto plazo.</li>
         </ul>
       </article>
 
       <article class="card" id="ideas">
         <div class="tag">Aplicación práctica</div>
-        <h2 style="font-size:1.06rem;margin:.15rem 0;">Ajustes tácticos sugeridos para seguimiento diario</h2>
+        <h2 style="font-size:1.06rem;margin:.15rem 0;">Checklist táctico para seguimiento diario</h2>
         <ul>
-          <li><strong>Watchlist</strong>: separar "growth rentable" vs "growth sin caja" para evitar señales falsas.</li>
-          <li><strong>Renta fija</strong>: monitorear umbral US10Y &gt; 4,10% como posible gatillo de presión en tecnológicas.</li>
-          <li><strong>Cripto</strong>: usar niveles y no titulares; confirmar volumen antes de perseguir subas.</li>
-          <li><strong>Diversificación</strong>: sostener núcleo defensivo para amortiguar shocks de earnings.</li>
+          <li><strong>Riesgo macro:</strong> vigilar si US10Y rompe al alza para ajustar exposición growth.</li>
+          <li><strong>Equity:</strong> priorizar empresas con flujo de caja y catalizadores claros.</li>
+          <li><strong>Temas:</strong> monitorear energía y activos tokenizados como focos de rotación.</li>
+          <li><strong>Disciplina:</strong> usar entradas escalonadas y rebalanceos en vez de decisiones binarias.</li>
         </ul>
         <a class="btn" href="./tendencias-ideas.html">Ver ideas de cartera</a>
         <a class="btn" href="./radar-financiero.html" style="margin-left:6px;">Abrir radar financiero</a>
